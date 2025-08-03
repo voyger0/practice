@@ -1,2 +1,2 @@
-print("ansh bhadva")
+print("ansh")
 print("aman smart")
